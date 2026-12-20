@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Request a Quote — 4 Brothers Coal</title>
+<meta name="description" content="Request a quote for charcoal, briquettes, firewood or wood vinegar from 4 Brothers Coal, Durban.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="quote">
+
+<div class="marquee-bar" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Free delivery within 20km of Durban Central on 25+ bags</span>
+    <span>WhatsApp Bandile 071 191 2020</span>
+    <span>WhatsApp Ayabonga 072 525 0591</span>
+    <span>Charcoal · Briquettes · Firewood · Wood Vinegar</span>
+    <span>Free delivery within 20km of Durban Central on 25+ bags</span>
+    <span>WhatsApp Bandile 071 191 2020</span>
+    <span>WhatsApp Ayabonga 072 525 0591</span>
+    <span>Charcoal · Briquettes · Firewood · Wood Vinegar</span>
+  </div>
+</div>
+<div class="scroll-progress"><div class="scroll-progress-fill"></div></div>
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="wordmark">
+      <img src="assets/images/logo-mark.png" alt="4 Brothers Coal logo">
+      <span class="wordmark-text">4 BROTHERS COAL<small>Braai · Bake · Bond · Cook</small></span>
+    </a>
+    <nav aria-label="Primary">
+      <ul class="nav-links">
+        <li><a href="index.html" data-page="home">Home</a></li>
+        <li><a href="about.html" data-page="about">About</a></li>
+        <li><a href="products.html" data-page="products">Products</a></li>
+        <li><a href="production.html" data-page="production">Production</a></li>
+        <li><a href="sustainability.html" data-page="sustainability">Sustainability</a></li>
+        <li><a href="gallery.html" data-page="gallery">Gallery</a></li>
+        <li><a href="contact.html" data-page="contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <div data-auth-slot><a href="login.html" class="btn btn--ghost">Login</a></div>
+      <a href="quote.html" class="btn btn--ember magnetic">Request a Quote</a>
+    </div>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="mobile-panel">
+  <nav aria-label="Mobile">
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="production.html">Production</a></li>
+      <li><a href="sustainability.html">Sustainability</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="nav-actions">
+    <a href="quote.html" class="btn btn--ember btn--full">Request a Quote</a>
+    <a href="login.html" class="btn btn--ghost btn--full">Login</a>
+    <a href="signup.html" class="btn btn--ghost btn--full">Sign Up</a>
+  </div>
+</div>
+
+<main>
+
+  <section class="page-hero">
+    <div class="container">
+      <p class="eyebrow reveal">Request a quote</p>
+      <h1 class="reveal reveal-delay-1">Let's talk charcoal.</h1>
+      <p class="narrow reveal reveal-delay-2">Tell us what you need and we'll get back to you with pricing and delivery — free within 20km of Durban Central on 25+ bags.</p>
+    </div>
+  </section>
+
+  <section class="section--tight">
+    <div class="container" style="max-width: 720px;">
+
+      <form data-quote-form novalidate>
+
+        <div class="form-field">
+          <label for="q-business">Business / your name</label>
+          <input type="text" id="q-business" name="business" required>
+          <div class="form-error">Please tell us your name or business name.</div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-field">
+            <label for="q-phone">WhatsApp number</label>
+            <input type="tel" id="q-phone" name="phone" required>
+            <div class="form-error">Please enter a valid phone number.</div>
+          </div>
+          <div class="form-field">
+            <label for="q-email">Email (optional)</label>
+            <input type="email" id="q-email" name="email">
+          </div>
+        </div>
+
+        <div class="form-field">
+          <label for="q-product">What do you need?</label>
+          <select id="q-product" name="product" required>
+            <option value="">Select a product</option>
+            <option value="Charcoal 5kg">Charcoal — 5kg (R35,00)</option>
+            <option value="Briquettes 4kg">Briquettes — 4kg (R40,00)</option>
+            <option value="Instant Lite Charcoal 2kg">Instant Lite Charcoal — 2kg (R30,00)</option>
+            <option value="Firewood Hardwood 7kg">Firewood — Hardwood 7kg (R28,00)</option>
+            <option value="Firewood Softwood 7kg">Firewood — Softwood 7kg (R26,00)</option>
+            <option value="Firewood Hardwood 15kg/25kg bag">Firewood — Hardwood 15kg on 25kg bag (R58,00)</option>
+            <option value="Wood Vinegar 500ml">Wood Vinegar — 500ml (R245,00)</option>
+            <option value="Wood Vinegar 1L">Wood Vinegar — 1 litre (R395,00)</option>
+            <option value="Wood Vinegar 4L">Wood Vinegar — 4 litres (R1295,00)</option>
+            <option value="Mixed order">Mixed order — tell us in notes</option>
+          </select>
+          <div class="form-error">Please choose a product.</div>
+        </div>
+
+        <div class="form-field">
+          <label for="q-qty">How many bags / units?</label>
+          <div class="qty-control" id="qty-widget">
+            <button type="button" aria-label="Decrease quantity" data-qty-down>−</button>
+            <span id="qty-display">25</span>
+            <button type="button" aria-label="Increase quantity" data-qty-up>+</button>
+          </div>
+          <input type="hidden" id="q-qty" name="quantity" value="25" required>
+          <p style="font-size:.78rem; margin-top:.6em;">Orders of 25+ bags qualify for free delivery within 20km of Durban Central.</p>
+        </div>
+
+        <div class="form-field">
+          <label for="q-date">Preferred delivery / pickup date</label>
+          <input type="date" id="q-date" name="date" required>
+          <div class="form-error">Please choose a date.</div>
+        </div>
+
+        <div class="form-field">
+          <label for="q-notes">Anything else we should know?</label>
+          <textarea id="q-notes" name="notes" placeholder="Delivery address, business type, delivery frequency, etc."></textarea>
+        </div>
+
+        <button type="submit" class="btn btn--ember btn--full magnetic">Submit Quote Request</button>
+        <p style="font-size:.78rem; margin-top:1em; text-align:center;">We reply on WhatsApp, usually within a few hours.</p>
+      </form>
+
+      <div data-quote-confirm style="display:none; text-align:center; padding: 40px 0;">
+        <div style="width:64px;height:64px;border-radius:50%;border:1px solid var(--ember); display:flex; align-items:center; justify-content:center; margin: 0 auto 24px; animation: fadein .6s var(--ease-out);">
+          <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="var(--ember-bright)" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+        </div>
+        <h2>Quote request ready</h2>
+        <p class="mx-auto">Thanks — your request is ready. Send it to us directly on WhatsApp so we can confirm pricing and availability right away.</p>
+        <div class="btn-group" style="justify-content:center; display:flex; gap:14px; margin-top:1.4em; flex-wrap:wrap;">
+          <a href="https://wa.me/27711912020" target="_blank" rel="noopener" class="btn btn--ember magnetic">WhatsApp Bandile</a>
+          <a href="https://wa.me/27725250591" target="_blank" rel="noopener" class="btn magnetic">WhatsApp Ayabonga</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4 class="wordmark" style="font-size:1rem; margin-bottom:1em; gap:10px;"><img src="assets/images/logo-mark.png" alt="" style="height:32px;">4 BROTHERS COAL</h4>
+        <p style="max-width: 34ch;">Charcoal, briquettes, firewood and wood vinegar, produced in Durban. Braai. Bake. Bond &amp; cook with ease.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="production.html">Production</a></li>
+          <li><a href="sustainability.html">Sustainability</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Products</h4>
+        <ul>
+          <li><a href="products.html">Charcoal</a></li>
+          <li><a href="products.html">Briquettes</a></li>
+          <li><a href="products.html">Firewood</a></li>
+          <li><a href="products.html">Wood Vinegar</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Connect</h4>
+        <div class="social-icons" style="margin-bottom: 1em;">
+          <a href="https://instagram.com/4brotherscoal" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram @4brotherscoal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1"/></svg></a>
+          <a href="https://facebook.com/4brotherscoal" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook @4brotherscoal"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-7.5H16l.5-3h-3V8.5c0-.9.3-1.5 1.6-1.5H16.5V4.3C16.2 4.2 15.2 4 14 4c-2.5 0-4 1.5-4 4.3V10.5H7.5v3H10V21h3.5z"/></svg></a>
+          <a href="https://tiktok.com/@4brotherscoal" target="_blank" rel="noopener" aria-label="TikTok" title="TikTok @4brotherscoal"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.5 3c.3 2 1.8 3.6 3.8 3.9v2.6c-1.4 0-2.7-.4-3.8-1.2v6.8c0 3.1-2.5 5.6-5.6 5.6S5.3 18.2 5.3 15.1c0-3 2.3-5.4 5.3-5.6v2.7c-1.5.2-2.6 1.4-2.6 2.9 0 1.6 1.3 2.9 2.9 2.9s2.9-1.3 2.9-2.9V3h2.7z"/></svg></a>
+          <a href="https://wa.me/27711912020" target="_blank" rel="noopener" aria-label="WhatsApp Bandile" title="WhatsApp Bandile — 071 191 2020"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15L2 22l5.1-1.3A10 10 0 1012 2zm0 18a8 8 0 01-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1112 20zm4.4-5.9c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1-.2.2-.6.8-.7.9-.1.2-.3.2-.5.1-1.3-.6-2.2-1.1-3-2.5-.2-.4.2-.4.6-1.2.1-.1 0-.3 0-.4-.1-.1-.5-1.3-.7-1.8-.2-.5-.4-.4-.5-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 1.9s.8 2.2 1 2.4c.1.1 1.7 2.6 4.1 3.6.6.2 1 .4 1.4.5.6.2 1.1.1 1.5.1.5-.1 1.4-.6 1.6-1.1.2-.5.2-1 .1-1.1-.1-.1-.2-.1-.4-.2z"/></svg></a>
+          <a href="https://wa.me/27725250591" target="_blank" rel="noopener" aria-label="WhatsApp Ayabonga" title="WhatsApp Ayabonga — 072 525 0591"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15L2 22l5.1-1.3A10 10 0 1012 2zm0 18a8 8 0 01-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1112 20zm4.4-5.9c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1-.2.2-.6.8-.7.9-.1.2-.3.2-.5.1-1.3-.6-2.2-1.1-3-2.5-.2-.4.2-.4.6-1.2.1-.1 0-.3 0-.4-.1-.1-.5-1.3-.7-1.8-.2-.5-.4-.4-.5-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 1.9s.8 2.2 1 2.4c.1.1 1.7 2.6 4.1 3.6.6.2 1 .4 1.4.5.6.2 1.1.1 1.5.1.5-.1 1.4-.6 1.6-1.1.2-.5.2-1 .1-1.1-.1-.1-.2-.1-.4-.2z"/></svg></a>
+        </div>
+        <span class="copyable" data-copy="071 191 2020" style="font-size:.85rem; display:block; margin-bottom:.4em;">071 191 2020</span>
+        <span class="copyable" data-copy="072 525 0591" style="font-size:.85rem; display:block;">072 525 0591</span>
+      </div>
+    </div>
+    <div class="divider"></div>
+    <div class="footer-bottom">
+      <span>© 2026 4 Brothers Coal (Pty) Ltd. All rights reserved.</span>
+      <span>Durban Central, South Africa</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-to-top" aria-label="Back to top">↑</button>
+<script src="assets/js/main.js"></script>
+<script>
+  // Quantity stepper
+  (function(){
+    var min = 1, step = 1;
+    var display = document.getElementById('qty-display');
+    var hidden = document.getElementById('q-qty');
+    function set(v){
+      v = Math.max(min, v);
+      display.textContent = v;
+      hidden.value = v;
+    }
+    document.querySelector('[data-qty-up]').addEventListener('click', function(){
+      set(parseInt(hidden.value, 10) + step);
+    });
+    document.querySelector('[data-qty-down]').addEventListener('click', function(){
+      set(parseInt(hidden.value, 10) - step);
+    });
+  })();
+</script>
+
+<nav class="mobile-bottom-nav" aria-label="Quick navigation">
+  <a href="index.html" data-page="home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg>Home</a>
+  <a href="products.html" data-page="products"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/></svg>Products</a>
+  <a href="quote.html" data-page="quote"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 4h16v12H8l-4 4V4z"/></svg>Quote</a>
+  <a href="account.html" data-page="account"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>Account</a>
+</nav>
+<a class="float-whatsapp" href="https://wa.me/27711912020" target="_blank" rel="noopener">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15L2 22l5.1-1.3A10 10 0 1012 2zm0 18a8 8 0 01-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1112 20zm4.4-5.9c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1-.2.2-.6.8-.7.9-.1.2-.3.2-.5.1-1.3-.6-2.2-1.1-3-2.5-.2-.4.2-.4.6-1.2.1-.1 0-.3 0-.4-.1-.1-.5-1.3-.7-1.8-.2-.5-.4-.4-.5-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 1.9s.8 2.2 1 2.4c.1.1 1.7 2.6 4.1 3.6.6.2 1 .4 1.4.5.6.2 1.1.1 1.5.1.5-.1 1.4-.6 1.6-1.1.2-.5.2-1 .1-1.1-.1-.1-.2-.1-.4-.2z"/></svg>
+  WhatsApp Us
+</a>
+</body>
+</html>

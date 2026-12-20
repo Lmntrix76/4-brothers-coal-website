@@ -1,0 +1,24 @@
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: SAMEORIGIN
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: geolocation=(), microphone=(), camera=()
+
+# HTML must always be revalidated so edits go live immediately
+/*.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+# Fingerprint-free assets: short browser cache, long CDN cache.
+# Cloudflare is purged on every deploy, so this is safe.
+/assets/images/*
+  Cache-Control: public, max-age=3600, s-maxage=31536000
+
+/assets/video/*
+  Cache-Control: public, max-age=3600, s-maxage=31536000
+  Accept-Ranges: bytes
+
+/assets/css/*
+  Cache-Control: public, max-age=3600, s-maxage=31536000
+
+/assets/js/*
+  Cache-Control: public, max-age=3600, s-maxage=31536000

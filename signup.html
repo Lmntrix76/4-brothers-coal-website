@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sign Up — 4 Brothers Coal Client Portal</title>
+<meta name="description" content="Create a 4 Brothers Coal client account to track orders and reservations.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="signup">
+
+<div class="marquee-bar" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Free delivery within 20km of Durban Central on 25+ bags</span>
+    <span>WhatsApp Bandile 071 191 2020</span>
+    <span>WhatsApp Ayabonga 072 525 0591</span>
+    <span>Charcoal · Briquettes · Firewood · Wood Vinegar</span>
+    <span>Free delivery within 20km of Durban Central on 25+ bags</span>
+    <span>WhatsApp Bandile 071 191 2020</span>
+    <span>WhatsApp Ayabonga 072 525 0591</span>
+    <span>Charcoal · Briquettes · Firewood · Wood Vinegar</span>
+  </div>
+</div>
+<div class="scroll-progress"><div class="scroll-progress-fill"></div></div>
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="wordmark">
+      <img src="assets/images/logo-mark.png" alt="4 Brothers Coal logo">
+      <span class="wordmark-text">4 BROTHERS COAL<small>Braai · Bake · Bond · Cook</small></span>
+    </a>
+    <nav aria-label="Primary">
+      <ul class="nav-links">
+        <li><a href="index.html" data-page="home">Home</a></li>
+        <li><a href="about.html" data-page="about">About</a></li>
+        <li><a href="products.html" data-page="products">Products</a></li>
+        <li><a href="production.html" data-page="production">Production</a></li>
+        <li><a href="sustainability.html" data-page="sustainability">Sustainability</a></li>
+        <li><a href="gallery.html" data-page="gallery">Gallery</a></li>
+        <li><a href="contact.html" data-page="contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <div data-auth-slot><a href="login.html" class="btn btn--ghost">Login</a></div>
+      <a href="quote.html" class="btn btn--ember magnetic">Request a Quote</a>
+    </div>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="mobile-panel">
+  <nav aria-label="Mobile">
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="production.html">Production</a></li>
+      <li><a href="sustainability.html">Sustainability</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="nav-actions">
+    <a href="quote.html" class="btn btn--ember btn--full">Request a Quote</a>
+    <a href="login.html" class="btn btn--ghost btn--full">Login</a>
+  </div>
+</div>
+
+<main>
+  <section class="auth-shell">
+    <div class="container">
+      <div class="auth-card reveal">
+        <p class="eyebrow">Client portal</p>
+        <h1 style="font-size:2rem;">Create your account</h1>
+        <p>Sign up to track quote requests, orders and reservations with 4 Brothers Coal.</p>
+
+        <form data-signup-form novalidate style="margin-top: 2em;">
+          <div class="form-field">
+            <label for="s-name">Full name / business contact</label>
+            <input type="text" id="s-name" name="name" required>
+            <div class="form-error">Please enter your name.</div>
+          </div>
+          <div class="form-field">
+            <label for="s-email">Email</label>
+            <input type="email" id="s-email" name="email" required>
+            <div class="form-error">Please enter a valid email address.</div>
+          </div>
+          <div class="form-field">
+            <label for="s-business">Business type</label>
+            <select id="s-business" name="businessType" required>
+              <option value="">Select one</option>
+              <option>Restaurant</option>
+              <option>Butchery</option>
+              <option>Shisa Nyama</option>
+              <option>Supermarket / retailer</option>
+              <option>Distributor</option>
+              <option>Private customer</option>
+              <option>Other</option>
+            </select>
+            <div class="form-error">Please select a business type.</div>
+          </div>
+          <div class="form-field">
+            <label for="s-password">Password</label>
+            <input type="password" id="s-password" name="password" required minlength="4">
+            <div class="form-error">Please choose a password (min. 4 characters).</div>
+          </div>
+          <div class="form-field" style="display:flex; align-items:flex-start; gap:.7em;">
+            <input type="checkbox" id="s-terms" name="terms" required style="width:auto; margin-top:.3em;">
+            <label for="s-terms" style="text-transform:none; letter-spacing:0; font-size:.85rem; margin:0;">I understand this account and my details are stored only in this browser for now.</label>
+          </div>
+          <button type="submit" class="btn btn--ember btn--full magnetic">Create Account</button>
+        </form>
+
+        <p class="auth-switch">Already have an account? <a href="login.html">Log in</a>.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="divider"></div>
+    <div class="footer-bottom">
+      <span>© 2026 4 Brothers Coal (Pty) Ltd. All rights reserved.</span>
+      <span>Durban Central, South Africa</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+
+<nav class="mobile-bottom-nav" aria-label="Quick navigation">
+  <a href="index.html" data-page="home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg>Home</a>
+  <a href="products.html" data-page="products"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/></svg>Products</a>
+  <a href="quote.html" data-page="quote"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 4h16v12H8l-4 4V4z"/></svg>Quote</a>
+  <a href="account.html" data-page="account"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>Account</a>
+</nav>
+<a class="float-whatsapp" href="https://wa.me/27711912020" target="_blank" rel="noopener">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15L2 22l5.1-1.3A10 10 0 1012 2zm0 18a8 8 0 01-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1112 20zm4.4-5.9c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1-.2.2-.6.8-.7.9-.1.2-.3.2-.5.1-1.3-.6-2.2-1.1-3-2.5-.2-.4.2-.4.6-1.2.1-.1 0-.3 0-.4-.1-.1-.5-1.3-.7-1.8-.2-.5-.4-.4-.5-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 1.9s.8 2.2 1 2.4c.1.1 1.7 2.6 4.1 3.6.6.2 1 .4 1.4.5.6.2 1.1.1 1.5.1.5-.1 1.4-.6 1.6-1.1.2-.5.2-1 .1-1.1-.1-.1-.2-.1-.4-.2z"/></svg>
+  WhatsApp Us
+</a>
+</body>
+</html>
